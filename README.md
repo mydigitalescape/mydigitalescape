@@ -14,7 +14,7 @@
 
 <br> [color my tree](https://colormytree.me/2026/01KB953C738D7V9YVFFV3AXDX3)! for the christmas season~~~
 
-<sub>if u want a sign back, leave your github :-) </sub>
+<sub>if u want a sign back, leave your github or sign my ata :-) </sub>
 </div>
 <br> <br> <br>
 <details>
