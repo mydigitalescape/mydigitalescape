@@ -2,7 +2,7 @@
   <sub>$\text{\color{grey}this is not made with light mode in mind}$</sub>
 </p>
 <br>
-<p align="center"> <img src="https://github.com/user-attachments/assets/33529aa7-452a-4699-89e3-a67743c5bbc2" width= "25" height= "auto" />⠀<img src="https://hits.sh/github.com/mydigitalescape.svg?style=flat-square&label=BODIES&extraCount=0&color=2B2630&labelColor=2B2630" width="auto" height="auto">⠀<img src="https://github.com/user-attachments/assets/f07b010c-fc93-460b-b366-e67a49565d00" width= "25" height= "auto" /> </p>
+<p align="center"> <img src="https://github.com/user-attachments/assets/33529aa7-452a-4699-89e3-a67743c5bbc2" width= "25" height= "auto" />⠀<img src="https://hits.sh/github.com/-mydigitalescape.svg?style=flat-square&label=BODIES&extraCount=2000&color=2B2630&labelColor=2B2630" width="auto" height="auto">⠀<img src="https://github.com/user-attachments/assets/f07b010c-fc93-460b-b366-e67a49565d00" width= "25" height= "auto" /> </p>
 <div align="center">
 <table>
   <tr>
