@@ -15,13 +15,37 @@
     </td>
   </tr>
 </table>
-<br><br><br>
-<a href="https://colormytree.me/2026/01KB953C738D7V9YVFFV3AXDX3">color my tree</a>! for the christmas season~~~
+</div>
+<br> <br>
+<div align="center">
   
-<sub>if u want a sign back, leave your github or sign my ata :-) </sub>
+  <details>
+    <summary>
+      awards
+    </summary>
+    <h5 align="center">
+      <table>
+        <h5 align="center">
+          <tr>
+            <td>
+              <p align="center">
+                <sub>
+                  <a href="https://github.com/pt-medals">@pt-medals</a> <a href="https://github.com/pt-fashion">@pt-fashion</a> <a href="https://github.com/juminotown">@juminotown</a> <a href="https://github.com/pt-walk-of-fame">@pt-walk-of-fame</a> <br> <a href="https://github.com/ponychievements">@ponychievements</a> <a href="https://github.com/piddlesjet">@piddlesjet</a> <a href="https://github.com/ponytown-nominations">@ponytown/nominations</a> <br> <a href="https://github.com/pt-nominations">@pt-nominations</a> <a href="https://github.com/paw-town">@paw-town</a> <a href="https://github.com/ponytowns-rewards">@ponytowns-rewards</a> <a href="https://github.com/knox-event">@knox-event</a> <br> <a href="https://github.com/THE-TEMPIST">@the-tempist</a> <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> <a href="https://github.com/pt-everypony">@pt-everypony</a> <br> <a href="https://github.com/bug-town">@bug-town</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a> <a href="https://github.com/marvelous-pt">@marvelous</a> <a href="https://github.com/title-town">@title-town</a>
+                </sub>
+                </p>
+            </td>
+          </tr>
+        </table>
+      </h5>
+  </details>
+  <br><br><br>
+  <details>
+    <summary>
+      me and my big bro</a>
+    </summary>
+    <h5 align="center">
+      <img src= "https://file.garden/asE5VerOW0QCN2OQ/IMG_1761.gif"><br>
+    </h5>
+  </details>
 </div>
 <br> <br> <br>
-<details>
-  <summary></summary><h5 align="center">
-<img src= "https://file.garden/asE5VerOW0QCN2OQ/IMG_1761.gif"><br>me and my <a href= "https://github.com/oncology-angel">brother</a>.
-  </details>
