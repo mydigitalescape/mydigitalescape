@@ -41,10 +41,9 @@
   <br><br><br><br>
   <details>
     <summary>
-      me and my big bro</a>
     </summary>
     <h5 align="center">
-      <img src= "https://file.garden/asE5VerOW0QCN2OQ/IMG_1761.gif"><br>
+      <img src= "https://file.garden/asE5VerOW0QCN2OQ/IMG_1761.gif"><br>me and my <a href="https://github.com/oncology-angel">big bro/loki</a>
     </h5>
   </details>
 </div>
