@@ -2,15 +2,18 @@
   <sub>$\text{\color{grey}this is not made with light mode in mind}$</sub>
 </p>
 <br>
-<p align="center"> <img src="https://file.garden/asE5VerOW0QCN2OQ/ezgif.com-gif-maker%20111.gif" width= "25" height= "auto">⠀<img src="https://hits.sh/github.com/mydigitalescape.svg?style=flat-square&label=MIDGARDIANS&extraCount=0&color=F4F7C6&labelColor=3F280F" width="auto" height="auto">⠀<img src="https://file.garden/asE5VerOW0QCN2OQ/ezgif.com-gif-maker%2012.gif" width= "25" height= "auto"> </p>
+<p align="center"> <img src="https://file.garden/asE5VerOW0QCN2OQ/ezgif.com-gif-maker%20111.gif" width= "25" height= "auto">⠀<img src="https://hits.sh/github.com/mydigitalescape.svg?style=flat-square&label=BODIES&extraCount=0&color=2B2630&labelColor=2B2630" width="auto" height="auto">⠀<img src="https://file.garden/asE5VerOW0QCN2OQ/ezgif.com-gif-maker%2012.gif" width= "25" height= "auto"> </p>
 <div align="center">
-
-  | [<img src= "https://github.com/user-attachments/assets/25e23702-3071-4d8f-b4cd-187bfdc76248" width="150">](https://www.tumblr.com/nymbiote) | <details><summary>$\text{\color{#F4F7C6}ponytown rewards}$</summary><br><sub>[@pt-fashion](https://github.com/pt-fashion) [@pt-medals](https://github.com/pt-medals) [juminotown](https://github.com/juminotown) <br/> [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) [@ponychievements](https://github.com/ponychievements) <br/> [@ponytown-nominations](https://github.com/ponytown-nominations) [@title-town](https://github.com/title-town) <br/> [@pt-nominations](https://github.com/pt-nominations) [@paw-town](https://github.com/paw-town) [bug-town](https://github.com/bug-town) <br/> [@ponytowns-rewards](https://github.com/ponytowns-rewards) [@the-tempist](https://github.com/THE-TEMPIST) <br/> [pt-ship-nominations](https://github.com/pt-ship-nominations) [pt-everypony](https://github.com/pt-everypony) <br/> [@piddlesjet](https://github.com/piddlesjet) [pony-town-nominations](https://github.com/pony-town-nominations) <br/> [@marvelous-pt](https://github.com/marvelous-pt) [knox-event](https://github.com/knox-event)</sub></details><details><summary>$\text{\color{#74B2A0}basic about me}$</summary><sub>$\text{\color{#F4F7C6}chris/anthony he/him mascneu terms}$<br>$\text{\color{#C4E2BC}avoidant minor low empathy sx6w5}$<br>$\text{\color{#74B2A0}basic dni i block freely c*h enc}$<br>$\text{\color{#588474}eng only irritated easily w2i preferred}$</sub></details><details><summary>$\text{\color{#588474}directory}$</summary><br> $\text{\color{#C4E2BC}f}$[luffle](https://fluffle.cc/anthonyy) $\text{\color{#74B2A0}p}$[rns.cc](https://pronouns.cc/@fantastic4) $\text{\color{#588474}新}$[book](https://clickforfreemoney.atabook.org) $\text{\color{#3F2910}s}$[trawpage](https://doctorrchase.straw.page)</sub></details> <br/> [<img src= "https://file.garden/asE5VerOW0QCN2OQ/ezgif.com-gif-maker%208.gif" width="60">](https://dearlovedive.github.io/cookie-maker/) ⠀[<img src= "https://file.garden/asE5VerOW0QCN2OQ/ezgif.com-gif-maker%209.gif" width="60">](https://www.zounoashi.com/#/game/karaage)⠀ [<img src= "https://file.garden/asE5VerOW0QCN2OQ/ezgif.com-gif-maker%2011.gif" width="60">](https://scratch.mit.edu/projects/1332014824/) |
-| :---: | :---: |
-
-<p align="center"
-  
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Griffy&size=25&pause=1000&color=F4F7C6&center=true&vCenter=true&width=750&lines=Hear+me%2C+Galactus!+I+am+Thor+the+Thunderer;son+of+Odin%2C+prince+of+Asgard%2C+but+today%2C+above+all+things;I+am+an+avenger%2C+and+this+world+is+under+my+protection!)](https://git.io/typing-svg)
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/a0bbc6cd-5095-4b2b-b3b0-39432e92c0e3" width="350">
+      <br>
+      <p align="center">
+      <a href="https://fluffle.cc/anthonyy"><img height="17" src="https://github.com/user-attachments/assets/d07b8e0d-c842-4f5e-b50b-ca2c90b341ac" /></a> <a href="https://doctorrchase.straw.page"><img height="17" src="https://github.com/user-attachments/assets/d4c87531-70d6-4e57-9432-1adf2a6c68c8" /></a> <a href="https://clickforfreemoney.atabook.org"><img height="17" src="https://github.com/user-attachments/assets/f9f25492-26fc-465f-b73d-474a25fa5f39" /></a> <a href="https://pronouns.cc/@fantastic4"><img height="17" src="https://github.com/user-attachments/assets/a5a57981-ab1d-4203-8cb0-ae8cfcdf498b" /></a>
+    </td>
+  </tr>
+</table>
 
 <br> [color my tree](https://colormytree.me/2026/01KB953C738D7V9YVFFV3AXDX3)! for the christmas season~~~
 
