@@ -39,6 +39,7 @@
       </h5>
   </details>
   <br><br><br><br><br><br><br><br><br>
+  <sub>
   <details>
     <summary>
     </summary>
@@ -46,4 +47,4 @@
       <img src= "https://file.garden/asE5VerOW0QCN2OQ/IMG_1761.gif"><br>me and my <a href="https://github.com/oncology-angel">big bro/loki</a>
     </h5>
   </details>
-</div>
+  </sub>
