@@ -44,7 +44,12 @@
     <summary>
     </summary>
     <h5 align="center">
-      <img src= "https://file.garden/asE5VerOW0QCN2OQ/IMG_1761.gif"><br>me and my <a href="https://github.com/oncology-angel">big bro/loki</a>
+      jesus, look at this guy. #notsigma
+      <br> <br>
+      <img width="300" src="https://github.com/user-attachments/assets/01ac5b07-8d52-4d1a-a946-1008994435c9" /> <img width="300" src="https://github.com/user-attachments/assets/9cd6ed19-0c74-4999-ac03-4822a2bce5ee" />
+      <br> <br>
+      <img width="300" src="https://github.com/user-attachments/assets/04a92b25-b6bb-4fea-a467-5f1129d5f804" />
+      <br>
     </h5>
   </details>
   </sub>
