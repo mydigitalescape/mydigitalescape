@@ -44,11 +44,11 @@
     <summary>
     </summary>
     <h5 align="center">
-      jesus, look at this guy. #notsigma
+      patrick bateman, i love the novel and film.
       <br> <br>
-      <img width="300" src="https://github.com/user-attachments/assets/01ac5b07-8d52-4d1a-a946-1008994435c9" /> <img width="300" src="https://github.com/user-attachments/assets/9cd6ed19-0c74-4999-ac03-4822a2bce5ee" />
+      <img width="300" src="https://github.com/user-attachments/assets/5d2b48b4-58f2-4336-bd12-149e28a1f2cd" /> <img width="300" src="https://github.com/user-attachments/assets/9587c7e7-6b0f-4f01-a7e2-0234f787bd31" />
       <br> <br>
-      <img width="300" src="https://github.com/user-attachments/assets/04a92b25-b6bb-4fea-a467-5f1129d5f804" />
+      <img width="300" src="https://github.com/user-attachments/assets/fc1d24c9-3a77-4933-99bf-58fc1075633e" />
       <br>
     </h5>
   </details>
