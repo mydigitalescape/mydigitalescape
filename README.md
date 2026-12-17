@@ -46,9 +46,13 @@
     <h5 align="center">
       patrick bateman, i love the novel and film.
       <br> <br>
+      <img width="300" src="https://github.com/user-attachments/assets/fc1d24c9-3a77-4933-99bf-58fc1075633e" />
+      <br> <br>
       <img width="300" src="https://github.com/user-attachments/assets/5d2b48b4-58f2-4336-bd12-149e28a1f2cd" /> <img width="300" src="https://github.com/user-attachments/assets/9587c7e7-6b0f-4f01-a7e2-0234f787bd31" />
       <br> <br>
-      <img width="300" src="https://github.com/user-attachments/assets/fc1d24c9-3a77-4933-99bf-58fc1075633e" />
+      me and crew, who wants to be my friend.lol
+      <br>
+      <img width="300" src="https://github.com/user-attachments/assets/68f9017a-359f-4594-b5c6-fc75a6947db6" />
       <br>
     </h5>
   </details>
