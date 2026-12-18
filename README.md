@@ -47,13 +47,13 @@
       patrick bateman gifs, i love the novel and film.
       <br> <br>
       <img alt="patrick bateman" width="300" src="https://github.com/user-attachments/assets/fc1d24c9-3a77-4933-99bf-58fc1075633e" />
-      <br>
+      <br> <br>
       batemans a horrible person and i dont support his actions, me and him just share traits and he makes me feel seen.ok.bye
       <br> <br>
       <img alt="patrick bateman" width="300" src="https://github.com/user-attachments/assets/5d2b48b4-58f2-4336-bd12-149e28a1f2cd" /> <img alt="patrick bateman" width="300" src="https://github.com/user-attachments/assets/9587c7e7-6b0f-4f01-a7e2-0234f787bd31" />
       <br> <br>
       hm: me and my big bro!! hi big bro
-      <br>
+      <br> <br>
       <img alt="thor and loki" width="300" src="https://github.com/user-attachments/assets/f91539ad-1669-4253-b862-da60f1479dc0" />
       <br>
     </h5>
