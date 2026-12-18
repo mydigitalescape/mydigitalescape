@@ -38,11 +38,11 @@
         </table>
       </h5>
   </details>
-  <sub>
   <br><br><br><br><br><br><br><br><br>
   <details>
     <summary>
     </summary>
+    <sub>
     <h5 align="center">
       patrick bateman gifs, i love the novel and film.
       <br> <br>
