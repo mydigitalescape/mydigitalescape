@@ -55,6 +55,8 @@
       hm: me and my big bro!! hi big bro
       <br> <br>
       <img alt="thor and loki" width="300" src="https://github.com/user-attachments/assets/f91539ad-1669-4253-b862-da60f1479dc0" />
+      <br> <br>
+      $\text{\color{grey}im thor btw}$
       <br>
     </h5>
   </details>
