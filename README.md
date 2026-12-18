@@ -48,7 +48,7 @@
       <br> <br>
       <img alt="patrick bateman" width="300" src="https://github.com/user-attachments/assets/fc1d24c9-3a77-4933-99bf-58fc1075633e" />
       <br> <br>
-      batemans a horrible person and i dont support his actions, me and him just share traits and he makes me feel seen.ok.bye
+      batemans a horrible person and i dont support him, we just share traits and he makes me feel seen in a way.ok.bye
       <br> <br>
       <img alt="patrick bateman" width="300" src="https://github.com/user-attachments/assets/5d2b48b4-58f2-4336-bd12-149e28a1f2cd" /> <img alt="patrick bateman" width="300" src="https://github.com/user-attachments/assets/9587c7e7-6b0f-4f01-a7e2-0234f787bd31" />
       <br> <br>
