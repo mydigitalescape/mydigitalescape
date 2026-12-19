@@ -10,7 +10,7 @@
       <a href="https://www.tumblr.com/nymbiote"><img src="https://github.com/user-attachments/assets/d61671ae-dcae-4f0e-b088-03113867a453" width="350" /></a>
       <br><br>
       <p align="center">
-      <a href="https://fluffle.cc/anthonyy"><img height="17" src="https://github.com/user-attachments/assets/d07b8e0d-c842-4f5e-b50b-ca2c90b341ac" /></a>⠀<a href="https://doctorrchase.straw.page"><img height="17" src="https://github.com/user-attachments/assets/d4c87531-70d6-4e57-9432-1adf2a6c68c8" /></a>⠀<a href="https://clickforfreemoney.atabook.org"><img height="17" src="https://github.com/user-attachments/assets/f9f25492-26fc-465f-b73d-474a25fa5f39" /></a>⠀<a href="https://pronouns.cc/@nobodysfault"><img height="17" src="https://github.com/user-attachments/assets/a5a57981-ab1d-4203-8cb0-ae8cfcdf498b" /></a>
+      <a href="https://fluffle.cc/anthonyy"><img height="17" src="https://github.com/user-attachments/assets/d07b8e0d-c842-4f5e-b50b-ca2c90b341ac" /></a>⠀<a href="https://doctorrchase.straw.page"><img height="17" src="https://github.com/user-attachments/assets/20a2429b-4303-4ad0-83ec-6d5e35e698cf" /></a>⠀<a href="https://clickforfreemoney.atabook.org"><img height="17" src="https://github.com/user-attachments/assets/f9f25492-26fc-465f-b73d-474a25fa5f39" /></a>⠀<a href="https://pronouns.cc/@nobodysfault"><img height="17" src="https://github.com/user-attachments/assets/a5a57981-ab1d-4203-8cb0-ae8cfcdf498b" /></a>
       <br><br>
     </td>
   </tr>
