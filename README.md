@@ -7,6 +7,9 @@
 <table>
   <tr>
     <td>
+      <p align= "center">
+        <sub>$\text{\color{grey}art by batemanslop on tiktok}$</sub>
+      </p>
       <a href="https://www.tumblr.com/nymbiote"><img src="https://github.com/user-attachments/assets/d61671ae-dcae-4f0e-b088-03113867a453" width="350" /></a>
       <br><br>
       <p align="center">
